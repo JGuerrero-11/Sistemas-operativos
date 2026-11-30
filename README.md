@@ -1,6 +1,8 @@
 # Sistemas Operativos
 
-![Sistemas operativos](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Linux_kernel_map.png/640px-Linux_kernel_map.png)
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/250px-Tux.svg.png" alt="Tux, mascota de Linux" width="250">
+</p>
 
 ## Índice
 
